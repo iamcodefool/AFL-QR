@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Testing / tooling
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Generated outputs (all results are reproducible from the drivers)
+results/*
+!results/.gitkeep
+*.log
+admm_run_log.csv
+
+# External / large data that is NOT redistributed
+data/TCPD/
+data/raw/
+data/tcpd/
+# Fama-French CSVs ARE redistributed (public domain, Kenneth R. French library)
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

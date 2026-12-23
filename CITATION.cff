@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying article and this repository."
+title: "aflqr: Adaptive fused-Lasso quantile regression for scalable robust structural change detection"
+abstract: >-
+  Reference implementation of the adaptive fused-Lasso quantile regression
+  (AFL-QR) framework: rolling-MAD scaling, adaptive group-fused and sparse
+  penalties, a proximal ADMM solver with an exact (sparse Cholesky/LU) and a
+  matrix-free preconditioned-CG mode, robust BIC tuning, change-point detection
+  and temporal aggregation, and self-contained L2 PELT/BinSeg/Window/DynP
+  baselines.
+authors:
+  - family-names: "Li"
+    given-names: "Chujin"
+    email: "lichujin@hust.edu.cn"
+    affiliation: "Huazhong University of Science and Technology, Wuhan, China"
+  - family-names: "Zheng"
+    given-names: "Xurui"
+    affiliation: "Huazhong University of Science and Technology, Wuhan, China"
+  - family-names: "Hu"
+    given-names: "Aijun"
+    affiliation: "Hubei University of Education, Wuhan, China"
+  - family-names: "Mei"
+    given-names: "Lifang"
+    affiliation: "Huazhong University of Science and Technology, Wuhan, China"
+  - family-names: "Meng"
+    given-names: "Xia"
+    affiliation: "Huazhong University of Science and Technology, Wuhan, China"
+version: "1.0.0"
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/iamcodefool/AFL-QR"
+url: "https://github.com/iamcodefool/AFL-QR"
+keywords:
+  - structural change
+  - change-point detection
+  - quantile regression
+  - fused Lasso
+  - ADMM
+  - robust statistics
+preferred-citation:
+  type: article
+  title: "Scalable robust structural change detection with adaptive fused-Lasso quantile regression"
+  authors:
+    - family-names: "Li"
+      given-names: "Chujin"
+    - family-names: "Zheng"
+      given-names: "Xurui"
+    - family-names: "Hu"
+      given-names: "Aijun"
+    - family-names: "Mei"
+      given-names: "Lifang"
+    - family-names: "Meng"
+      given-names: "Xia"
+  journal: "Computational Statistics"
+  year: 2026

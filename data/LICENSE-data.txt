@@ -1,0 +1,16 @@
+# MIT License summary
+
+Copyright (c) 2025 Chujin Li, Xurui Zheng, Aijun Hu, Lifang Mei, Xia Meng.
+
+The source code in this repository is released under the MIT License; see the
+`LICENSE` file at the repository root for the full text.
+
+**The final licence choice must be confirmed by the authors before the public
+GitHub release.** If the authors prefer a different licence (for example
+BSD-3-Clause, or CC BY 4.0 for the data documentation), replace `LICENSE` and
+update this note and the "License" section of `README.md`.
+
+The bundled data files are public data from the Kenneth R. French Data Library
+and are included for convenience only; they are not a product of the authors.
+The Turing Change Point Dataset (TCPD) is **not** redistributed here; see
+`data/README.md` for download instructions.
